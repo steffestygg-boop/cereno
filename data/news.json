@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:14:19+00:00",
+  "updated_at": "2026-11-30T08:43:32+00:00",
   "feed": "Källkontrollerade notiser + automatiska, obekräftade Google News RSS-rubriker",
   "items": [
     {
@@ -45,17 +45,10 @@
       "verified": false
     },
     {
-      "title": "Handelsstoppet i Cereno Scientific hävs - EFN",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xRTRibDU3eW04VVlfU0dhQU5rVVZiN2ZCYWM3LVhwSDhyREpPZzFZZmt2Z2tnZmliWUp3dWstZ25Ua3RuVU1CdmhmWEVvWWtqQ3lrTTdtOUFacjlxMFZqaXpoSXU?oc=5",
-      "date": "2026-11-13",
-      "source": "EFN",
-      "verified": false
-    },
-    {
-      "title": "Cereno Scientifics handelsstopp hävs - DI",
+      "title": "Cereno Scientifics handelsstopp hävs - Dagens industri",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWTAxNTBydHlpNmJOUDQtX3c1bmRELWRpellNQmFOSEhYRGRIMGxHcWlRQ0wwOFZkSkl2VzVVS3lOeldxdlZVUHBxR1cwb3d5VkhWVDJHd0RyTHBfemotTTI5UTlnX1JmWDBKWA?oc=5",
       "date": "2026-11-13",
-      "source": "DI",
+      "source": "Dagens industri",
       "verified": false
     },
     {
@@ -77,13 +70,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGZjdVdjVWNHSURna1VrRWtLQ0xPNHRkV2NRamo4QnlhTEJsbUtpVW9meThLOUpna3dTWVUxMXlWYjZHRjNoaXJuc0JCWUUteERRRWlfd1EwSFBsdFFQT1NKVGpaRHdmSWJSeWJGQVRIVkZxXzFrc19xTFFYRUdSN1ctYWNPRkF1Q05YT0VkN1V3YU9aM1RqcXBLMkM1cS04bzU5Y0tUOG1nSHNranFRcFhPVkpuUQ?oc=5",
       "date": "2026-11-12",
       "source": "Börsvärlden",
-      "verified": false
-    },
-    {
-      "title": "Cereno siktar på fas IIb IND-ansökan för CS014 och trappar upp EPIMODE - Biostock",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0szVjVEUU04TjNadzk4RldFVDJzMG12YThsdlFjaFNvc1VsMVdVRFlzdnprOWZmNk91Wk9TcVN5WWZfUl8ydWxrXzNHcjlwYUxISFVZcjlCdWp5cjJtNHY0SWI1d3JneWFUZEd5UjJvRGtOWlVITUlub0dSVUFqaVV2WVBpV2FkZkdEckN0b1RKZkFRTGl5aHliX1NieHVZ?oc=5",
-      "date": "2026-11-04",
-      "source": "Biostock",
       "verified": false
     },
     {
