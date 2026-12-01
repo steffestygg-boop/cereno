@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-01T11:45:19+01:00",
+  "updated_at": "2026-12-01T16:58:28+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,8 +12,8 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-01",
-      "generated_at": "2026-12-01T11:45:19+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 2 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "generated_at": "2026-12-01T16:58:28+01:00",
+      "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
           "date": "2026-11-30",
@@ -67,6 +67,12 @@
         }
       ],
       "updates": [
+        {
+          "title": "Ny finansieringsvarning: Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - Dagens industri",
+          "detail": "Prioritet: bevakning. Läs varningsrutan och dess källa innan slutsatser dras.",
+          "kind": "varning",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWTAxNTBydHlpNmJOUDQtX3c1bmRELWRpellNQmFOSEhYRGRIMGxHcWlRQ0wwOFZkSkl2VzVVS3lOeldxdlZVUHBxR1cwb3d5VkhWVDJHd0RyTHBfemotTTI5UTlnX1JmWDBKWA?oc=5"
+        },
         {
           "title": "Milstolpe tillagd: Första patienten doserad i EPIMODE",
           "detail": "Placerad: 18 nov 2026 (genomförd).",
@@ -138,8 +144,8 @@
             "level": "bevakning",
             "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGZjdVdjVWNHSURna1VrRWtLQ0xPNHRkV2NRamo4QnlhTEJsbUtpVW9meThLOUpna3dTWVUxMXlWYjZHRjNoaXJuc0JCWUUteERRRWlfd1EwSFBsdFFQT1NKVGpaRHdmSWJSeWJGQVRIVkZxXzFrc19xTFFYRUdSN1ctYWNPRkF1Q05YT0VkN1V3YU9aM1RqcXBLMkM1cS04bzU5Y0tUOG1nSHNranFRcFhPVkpuUQ?oc=5"
           },
-          "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - DI": {
-            "title": "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - DI",
+          "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - Dagens industri": {
+            "title": "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - Dagens industri",
             "level": "bevakning",
             "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWTAxNTBydHlpNmJOUDQtX3c1bmRELWRpellNQmFOSEhYRGRIMGxHcWlRQ0wwOFZkSkl2VzVVS3lOeldxdlZVUHBxR1cwb3d5VkhWVDJHd0RyTHBfemotTTI5UTlnX1JmWDBKWA?oc=5"
           },
@@ -357,16 +363,18 @@
         "daterade milstolpar",
         "finansierings- och riskdata"
       ],
-      "source_errors": [],
+      "source_errors": [
+        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests"
+      ],
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade.",
       "stock_change": {
         "symbol": "CRNO-B.ST",
         "baseline_date": "2026-11-27",
         "baseline": 0.1799,
         "latest_date": "2026-12-01",
-        "latest": 0.226,
-        "change_sek": 0.0461,
-        "change_percent": 25.63,
+        "latest": 0.2298,
+        "change_sek": 0.0499,
+        "change_percent": 27.74,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
