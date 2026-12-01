@@ -1,60 +1,43 @@
-"""Hämta Cereno-rubriker utan att skriva över redaktionellt verifierade nyheter."""
+"""Refresh the chronological news feed from issuer releases and Swedish news search."""
 import datetime as dt
-import email.utils
 import json
-import pathlib
-import urllib.parse
-import urllib.request
-import xml.etree.ElementTree as ET
 
-ROOT = pathlib.Path(__file__).resolve().parents[1]
-FILE = ROOT / "data" / "news.json"
-QUERY = '("Cereno Scientific" OR "Cereno CS1" OR "Cereno CS014") when:90d'
-URL = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-    {"q": QUERY, "hl": "sv", "gl": "SE", "ceid": "SE:sv"}
-)
-request = urllib.request.Request(
-    URL, headers={"User-Agent": "Mozilla/5.0 (compatible; CerenoInvestorTracker/1.0)"}
-)
-with urllib.request.urlopen(request, timeout=30) as response:
-    xml = response.read()
-root = ET.fromstring(xml)
-previous = json.loads(FILE.read_text(encoding="utf-8"))
-pinned = [item for item in previous.get("items", []) if item.get("verified")]
-items = list(pinned)
-seen = {item.get("url") for item in items}
-added = 0
-for node in root.findall("./channel/item"):
-    title = (node.findtext("title") or "").strip()
-    url = (node.findtext("link") or "").strip()
-    if "cereno" not in title.casefold() or not url or url in seen:
-        continue
-    published = (node.findtext("pubDate") or "").strip()
-    try:
-        date = email.utils.parsedate_to_datetime(published).astimezone(
-            dt.timezone.utc
-        ).date().isoformat()
-    except (ValueError, TypeError, IndexError):
-        date = ""
-    items.append({
-        "title": title,
-        "url": url,
-        "date": date,
-        "source": (node.findtext("source") or "").strip(),
-        "verified": False
-    })
-    seen.add(url)
-    added += 1
-if added == 0:
-    raise RuntimeError("Inga nya tillgängliga Cereno-rubriker; bevarar föregående fil")
-pinned.sort(key=lambda x: x.get("date", ""), reverse=True)
-auto = sorted((x for x in items if not x.get("verified")),
-              key=lambda x: x.get("date", ""), reverse=True)[:20]
-payload = {
-    "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-    "feed": "Källkontrollerade notiser + automatiska, obekräftade Google News RSS-rubriker",
-    "items": pinned + auto
-}
-FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8")
-print(f"Sparat {len(pinned)} verifierade och {len(auto)} RSS-rubriker")
+from update_weekly_news import CONFIG, DATA, ISSUER, LOCAL_TZ, issuer_press_events, rss_events
+
+SLUG = {"cereno": "cereno-scientific", "isofol": "isofol-medical", "synact": "synact-pharma"}[ISSUER]
+
+
+def main():
+    path = DATA / "news.json"
+    previous = json.loads(path.read_text(encoding="utf-8"))
+    today = dt.datetime.now(LOCAL_TZ).date()
+    start = today - dt.timedelta(days=90)
+    releases, issuer_errors = issuer_press_events(start, today, SLUG)
+    headlines, rss_errors = rss_events([f'"{ISSUER}" when:90d'], start, today)
+    aliases = CONFIG[ISSUER]["aliases"]
+    headlines = [item for item in headlines if any(a in item["title"].casefold() for a in aliases)]
+    if not releases and not headlines:
+        raise RuntimeError("Ingen källa gav aktuella rubriker. Föregående nyhetsfil bevaras.")
+    items = {item["url"]: item for item in previous["items"]}
+    for item in releases + headlines:
+        if item["url"] not in items:
+            items[item["url"]] = {key: item[key] for key in ("title", "url", "source", "date")}
+            if item.get("published_at"):
+                items[item["url"]]["published_at"] = item["published_at"]
+    ordered = sorted(items.values(), key=lambda i: (i["date"], i.get("published_at", ""), bool(i.get("verified"))), reverse=True)
+    visible = []
+    auto_count = 0
+    for item in ordered:
+        if not item.get("verified"):
+            if auto_count >= 24:
+                continue
+            auto_count += 1
+        visible.append(item)
+    payload = dict(updated_at=dt.datetime.now(LOCAL_TZ).isoformat(timespec="seconds"),
+                   feed="Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
+                   items=visible, source_errors=issuer_errors + rss_errors)
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

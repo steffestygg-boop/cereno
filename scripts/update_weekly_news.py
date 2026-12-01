@@ -512,6 +512,8 @@ def enrich_events(events):
                 if entry.get("url") and entry["url"] != primary:
                     entry["additional_source_url"] = entry["url"]
                 entry["url"] = primary
+            if info.get("additional_source_url"):
+                entry["additional_source_url"] = info["additional_source_url"]
             entry["editorial_verified"] = True
         elif milestone:
             entry["summary"] = str(milestone.get("body", "")).strip()

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-12-01",
   "editorial_note": "Dokumenterade historiska fakta och uttryckligt prognosmarkerade framtidshändelser. Datum är Cerenos officiella uppgifter; kvartalsplacering av årsbaserade mål är endast visning.",
   "milestones": [
     {
@@ -137,12 +137,12 @@
     {
       "era": "Q4 2026",
       "track": "cs1",
-      "status": "future",
-      "date": "Q4 2026",
-      "title": "Första patient randomiseras och doseras",
-      "body": "Ledningen anger FPI som prioritet för återstoden av 2026; utfall ännu inte verifierat.",
+      "status": "done",
+      "date": "18 nov 2026",
+      "title": "Första patienten doserad i EPIMODE",
+      "body": "Den första patienten har randomiserats och fått sin första dos. Därmed har behandlingsdelen av studien med CS1 vid pulmonell arteriell hypertension startat.",
       "meaning": "Kritisk rekryteringsmilstolpe för EPIMODE.",
-      "url": "https://www.cerenoscientific.com/sv/nyhetsrum/pressmeddelanden?slug=cereno-scientific-publicerar-delarsrapport-for-tredje-kvartal-2026",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah",
       "delayed": true,
       "delayText": "FPI senare än initialt väntat enligt Cerenos Q3-rapport. Ingen säker ursprunglig kvartalstidpunkt att räkna månader från."
     },
@@ -172,9 +172,19 @@
       "status": "future",
       "date": "15 dec 2026",
       "title": "Extra bolagsstämma – emissionsbemyndigande",
-      "body": "Planerat beslut om bolagsordning och bemyndigande för företrädesemission.",
+      "body": "Stämman kl. 09 behandlar ändring av bolagsordningen och emissionsbemyndigande.",
       "meaning": "Nödvändigt villkor för att kunna slutföra emissionen.",
-      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-kallar-till-extra-bolagsstamma-1"
+    },
+    {
+      "era": "Q4 2026",
+      "track": "company",
+      "status": "future",
+      "date": "15 dec 2026",
+      "title": "Extra bolagsstämma om styrelseval",
+      "body": "Kl. 14 prövar stämman förslaget att välja Joakim Söderström som ordförande och välja om tre ledamöter.",
+      "meaning": "Anders Svensson är tillförordnad ordförande fram till valet.",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande"
     },
     {
       "era": "Q4 2026",

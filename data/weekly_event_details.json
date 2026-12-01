@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-12-01",
   "editorial_policy": "Kort med konkreta tal direkt. Fördjupning i klickbar dialog. Redaktionella uppgifter källgranskade mot varje primärkälla. Framtida RSS-rubriker får inte automatiskt felaktiga fakta.",
   "by_title": {
     "Avsikt till emission om 400 Mkr": {
@@ -164,6 +164,31 @@
         "Besked: 16 november 2026 kl. 07.00"
       ],
       "source_url": "https://mfn.se/a/synact-pharma/sten-sorensen-avgar-fran-synact-pharmas-styrelse"
+    },
+    "Cereno Scientifics valberedning presenterar förslag till styrelse med Joakim Söderström som återvändande styrelseordförande": {
+      "title": "Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande",
+      "summary": "Sten R. Sörensen avböjer omval till styrelsen. Valberedningen föreslår Joakim Söderström som ny ordförande inför extrastämman den 15 december kl. 14.",
+      "details": "Anders Svensson är tillförordnad ordförande fram till valet. Valberedningen föreslår omval av Svensson, Moi Brajanovic och Gunnar Olsson. Beskedet gäller Sörensens styrelseuppdrag. Han är fortsatt vd.",
+      "source_url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande",
+      "additional_source_url": "https://www.di.se/live/vd-n-kliver-av-styrelsen-i-krisande-cereno/"
+    },
+    "Cereno Scientific kallar till extra bolagsstämma": {
+      "title": "Cereno kallar till separat stämma för styrelseval den 15 december",
+      "summary": "Styrelsevalet behandlas kl. 14 i Göteborg. Samma dag kl. 09 hålls den tidigare utlysta stämman om emissionsbemyndigande.",
+      "details": "",
+      "source_url": "https://mfn.se/a/cereno-scientific/cereno-scientific-kallar-till-extra-bolagsstamma-2"
+    },
+    "Cereno Scientific utser Anders Svensson till tillförordnad styrelseordförande – valberedningen ser över styrelsens sammansättning": {
+      "title": "Anders Svensson blir tillförordnad ordförande i Cereno",
+      "summary": "Anders Svensson leder styrelsen fram till valet av ny ordförande.",
+      "details": "",
+      "source_url": "https://mfn.se/a/cereno-scientific/cereno-scientific-utser-anders-svensson-till-tillforordnad-styrelseordforande-valberedningen-ser-over-styrelsens-sammansattning"
+    },
+    "Cereno Scientific når viktig klinisk milstolpe när första patienten doseras i den globala Fas IIb-studien EPIMODE med CS1 vid PAH": {
+      "title": "Första patienten doserad i Cerenos fas IIb-studie EPIMODE",
+      "summary": "Den första patienten har randomiserats och fått sin första dos. Därmed har behandlingsdelen av studien med CS1 vid pulmonell arteriell hypertension startat.",
+      "details": "",
+      "source_url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
     }
   }
 }
