@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-01T09:43:38+01:00",
+  "updated_at": "2026-12-01T09:46:36+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-01",
-      "generated_at": "2026-12-01T09:43:38+01:00",
+      "generated_at": "2026-12-01T09:46:36+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 2 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -53,6 +53,36 @@
           "summary": "",
           "source": "DI",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xS1lMQTVrbUF6VGtVUDUwXzhiNUJ6Nkt6cEZ2SkpJRjVYVTRTYm04S1RxUmd1VDBkNkh3bThkMnZTOFdJUEtLOGM1MGNnaUpDUUFOUDdZTk9XeDJKSHVHNWNSZGR0NHRuUnd3amxHdXIxTXN6?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "details": "",
+          "importance": "",
+          "key_facts": [],
+          "editorial_verified": false
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Cereno Scientifics valberedning presenterar förslag till styrelse ... - MFN",
+          "category": "Bolagsledning och styrelse",
+          "summary": "",
+          "source": "MFN",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaHhudEk5bkluZjRJV3JhMG9jQnY2ZUNiMWRiUUQzWWNSTGNuRWJaRzlHMmZUR083S043ekFiTWNNQnFfdVZBUTR4RERQaTh1RENUUy1KOWF1ZDR1RmdqZ2xkRzJ5S2tPWkpQU3JjT2xtUnIxQ014Vjg0NzVJUHY2WUVXX1NCdVZmVklqUkVwelVBOU1OLUpwZXZFR3BFSGVtSTVfUktFVXgwWWt4b3ZnZnhGOTBRWjZQVE5Jb2VrcUZnQ3cyY2w2eFUyNnEzVEFiOVBmbGdhcnI1V05TQmZBTlFScnVhek1PS3lOc2VWUQ?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "details": "",
+          "importance": "",
+          "key_facts": [],
+          "editorial_verified": false
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Cereno Scientific’s Nomination Committee presents proposal for Bo... - MFN",
+          "category": "Övrigt",
+          "summary": "",
+          "source": "MFN",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdkhnZW5vUllKSXRPX05tc0ZTc2JLbWJxUFdhX2l5LWtNQWdfMmlKbWp0dnM4RTVLbDFYeTZiSENfSVlXaHU1ZGFhd2xuVFljanVCblAyem5NSEYzZzA1clQ3c3piYkNVSHlYazJuQk9HT3lWWnBkTTFFeXJ6RXBmZ0Rub0xDUnM4dzNLYjZKUC1qTFl2MHR4TEhGQjNUeWVWRjZWbDlLUDRRVC11aEZybW5LcDkyMWFwR1NVZWY4Nkdod1o5RW9MdGpNcjl3RTlJdG5PcVQxNG83dmg3M1h2b3VKRUtLc3RHbVEtdC11Vkl2Zld5RkFCSDRfLURrYi1HZ2JuTG93?oc=5",
           "verified": false,
           "origin": "rubrik",
           "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
