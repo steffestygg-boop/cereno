@@ -1,14 +1,27 @@
 {
-  "updated_at": "2026-12-01T09:40:30+01:00",
+  "updated_at": "2026-12-01T09:45:49+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
+    {
+      "title": "Joakim Söderström föreslås återvända som ordförande i Cereno",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWlOS2sxMzRjcFl0VlVqb0FGM25QVVVfV1Z0U1FwVlFEa1B5ZEtUcDhITGk4RmxUeDRRZFd5ME5NVUxOcHdLV3JxVGp1NHI0LWlPamFDd3RoLWRvVkNpWGh0SmF6MDN0bEU2cTlTZjUwem5tRnNlX0NWbmJYQVY5bHdMZXZENU5sZmVnTnRnM2RUN2s?oc=5",
+      "source": "Biostock",
+      "date": "2026-12-01"
+    },
     {
       "date": "2026-11-30",
       "title": "Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande",
       "url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande",
       "source": "Cereno Scientific",
       "summary": "Sten R. Sörensen avböjer omval till styrelsen. Valberedningen föreslår Joakim Söderström som ny ordförande inför extrastämman den 15 december kl. 14.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-30 21:30:00"
+    },
+    {
+      "title": "Vd:n kliver av styrelsen i krisande Cereno",
+      "url": "https://www.di.se/live/vd-n-kliver-av-styrelsen-i-krisande-cereno/",
+      "source": "DI",
+      "date": "2026-11-30"
     },
     {
       "date": "2026-11-27",
@@ -16,7 +29,8 @@
       "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-kallar-till-extra-bolagsstamma-2",
       "source": "Cereno Scientific",
       "summary": "Styrelsevalet behandlas kl. 14 i Göteborg. Samma dag kl. 09 hålls den tidigare utlysta stämman om emissionsbemyndigande.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-27 08:55:00"
     },
     {
       "date": "2026-11-27",
@@ -24,7 +38,21 @@
       "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-utser-anders-svensson-till-tillforordnad-styrelseordforande-valberedningen-ser-over-styrelsens-sammansattning",
       "source": "Cereno Scientific",
       "summary": "Anders Svensson leder styrelsen fram till valet av ny ordförande.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-27 07:30:00"
+    },
+    {
+      "title": "Anders Svensson blir tillförordnad ordförande i Cereno",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEtIajR4VHVhMHBlaEUxdVZRbTJIYmx4SFdWVFE2NXh5YjFFbEFqdmtxaDNYVjdXNDZpVnc1U08yaU9QdHMxekhUMjZmaVdBNTFfRjBWRko0c0RkMGwzMzlTWVdsMFVweU5HVnRLT0k5bU9qc3paNm92NUNjdjVya1VMNnNSZlVrcWZB?oc=5",
+      "source": "Biostock",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Cereno Scientific bjuder in till digitalt investerarmöte med frågestund",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-bjuder-in-till-digitalt-investerarmote-med-fragestund",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-20",
+      "published_at": "2026-11-20 13:00:00"
     },
     {
       "title": "Cereno Scientific: First patient, fresh momentum - Edison - Börsvärlden",
@@ -39,7 +67,28 @@
       "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah",
       "source": "Cereno Scientific",
       "summary": "Den första patienten har randomiserats och fått sin första dos. Därmed har behandlingsdelen av studien med CS1 vid pulmonell arteriell hypertension startat.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-18 19:00:00"
+    },
+    {
+      "title": "Cereno Scientific meddelar att styrelseordföranden avgår på egen begäran",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-meddelar-att-styrelseordforanden-avgar-pa-egen-begaran",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-17",
+      "published_at": "2026-11-17 17:11:00"
+    },
+    {
+      "title": "Johan Eriksson lämnar Cerenos styrelse",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15MjlwQVhKRkpaSG5YaF9ZZXlLMzRQeE1DVXRPYkZsM3hQWXhLbjhQMVRrdGdGNGJQdFdUZ2t1elNUV01IbmF6eVR3ZlE3bTVjRjNsMzduby03M0F1c01WTktWaWpWcEhkWUxSNHVwYm1BSFE3X2c?oc=5",
+      "source": "Biostock",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "Cereno Scientific meddelar att styrelseledamot avgår på egen begäran",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-meddelar-att-styrelseledamot-avgar-pa-egen-begaran",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-16",
+      "published_at": "2026-11-16 22:35:00"
     },
     {
       "title": "Cereno Scientific: More runway, more opportunity - Edison - Börsvärlden",
@@ -47,6 +96,20 @@
       "date": "2026-11-16",
       "source": "Börsvärlden",
       "verified": false
+    },
+    {
+      "title": "Cereno Scientific lämnar ett förtydligande kring handelsstoppet",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-lamnar-ett-fortydligande-kring-handelsstoppet",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-13",
+      "published_at": "2026-11-13 08:26:00"
+    },
+    {
+      "title": "Cereno Scientific kallar till extra bolagsstämma",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-kallar-till-extra-bolagsstamma-1",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-13",
+      "published_at": "2026-11-13 08:00:00"
     },
     {
       "date": "2026-11-13",
@@ -74,7 +137,8 @@
       "title": "Avsikt att emittera units för cirka 400 Mkr och nytt Fenja-avtal",
       "source": "Cereno / MFN",
       "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-12 17:20:00"
     },
     {
       "title": "Cereno Scientific planerar företrädesemission om 400 miljoner kronor för fortsatt klinisk utveckling - Biostock",
@@ -91,6 +155,13 @@
       "verified": false
     },
     {
+      "title": "Cereno Scientific publicerar delårsrapport för tredje kvartal 2026",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-publicerar-delarsrapport-for-tredje-kvartal-2026",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-04",
+      "published_at": "2026-11-04 07:30:00"
+    },
+    {
       "date": "2026-11-04",
       "title": "Q3-rapport: EPIMODE-mål Q4 2028, CS014-fas IIb Q3 2027",
       "source": "Cereno",
@@ -105,11 +176,48 @@
       "verified": false
     },
     {
-      "title": "Starkt engagemang när Cereno samlar prövare till EPIMODE - Biostock",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02WEpMMzRzSW1rajlzQk9XNnVxNjh6NGUwTTVZQS00azhZb3dIWjJKbGNLNkd2NkxZSC1VdTlqSFMxc2hFdUF3SU1UdDY0bzA5S2ZUQW1ZaGgyZHVyVXAyc2I5Ukc1NHl1?oc=5",
-      "date": "2026-11-02",
+      "title": "Cereno siktar på fas IIb IND-ansökan för CS014 och trappar upp EPIMODE",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0szVjVEUU04TjNadzk4RldFVDJzMG12YThsdlFjaFNvc1VsMVdVRFlzdnprOWZmNk91Wk9TcVN5WWZfUl8ydWxrXzNHcjlwYUxISFVZcjlCdWp5cjJtNHY0SWI1d3JneWFUZEd5UjJvRGtOWlVITUlub0dSVUFqaVV2WVBpV2FkZkdEckN0b1RKZkFRTGl5aHliX1NieHVZ?oc=5",
       "source": "Biostock",
-      "verified": false
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Cereno Scientific stärker sitt patientengagemang och förutsättningarna för rekrytering till EPIMODE vid Global PH Summit",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-sitt-patientengagemang-och-forutsattningarna-for-rekrytering-till-epimode-vid-global-ph-summit",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-03",
+      "published_at": "2026-11-03 07:30:00"
+    },
+    {
+      "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
+      "source": "Aktiellt",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Cereno stärker patientkontakterna inför rekryteringen till EPIMODE",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0h0R2RBZmdZNWJfVVVUdW9vQ2hjTUdfUEFVbXZMeVV6SGFxVWxobE1ncnN2QTVYekRrVUtGZF82QjlOakVqUHlPdllwbTRDMG9CMVlGZ0R6S3ZLM1FVSXFyUUlHdkh4RURiTTliRWJoRHB2OXEwSjVqTy1GOGhubk00eGpRd0JoWm5DcW5JNzVwZ1FNWG56cUtfOA?oc=5",
+      "source": "Biostock",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Cereno Scientifics aktie handelsstoppas på First North",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
+      "source": "Börsvärlden",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Cereno Scientific ser starkt engagemang från prövare när den globala Fas IIb-studien EPIMODE avancerar",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-ser-starkt-engagemang-fran-provare-nar-den-globala-fas-iib-studien-epimode-avancerar",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-02",
+      "published_at": "2026-11-02 09:07:00"
+    },
+    {
+      "title": "Starkt engagemang när Cereno samlar prövare till EPIMODE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02WEpMMzRzSW1rajlzQk9XNnVxNjh6NGUwTTVZQS00azhZb3dIWjJKbGNLNkd2NkxZSC1VdTlqSFMxc2hFdUF3SU1UdDY0bzA5S2ZUQW1ZaGgyZHVyVXAyc2I5Ukc1NHl1?oc=5",
+      "source": "Biostock",
+      "date": "2026-11-02"
     },
     {
       "date": "2026-10-08",
@@ -117,13 +225,7 @@
       "source": "Cereno",
       "url": "https://view.news.eu.nasdaq.com/view?id=bac2b3efd349cf90706b8cf56dc46c45d&lang=en&src=micro",
       "verified": true
-    },
-    {
-      "title": "RX Securities upprepar köp på Cereno Scientific - ser fortsatt stor potential - Affärsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSEZPRTBlWnl0YjFtUFJqNXQ2YW5WSnhKeXA2Rm9jRjFuRHJvVGNRaFFZbC1GMFZoc3MzUXRsbGcyd0ZjVWZXejFGSU9lUUpCMlY5d0FvZWkwanE3S1dJTXh0V2tJQ0JfU1ZpWXJEdTBVSXFWUlZGN0cxTWI4VXRkWTlPbGJWcUZ6WGNyaEpEbWgyM0hMU0hQczlIXzRVSk9CM1NMZVZOTEhLNFRWZlJZOEVPMlRrTGM?oc=5",
-      "date": "2026-10-08",
-      "source": "Affärsvärlden",
-      "verified": false
     }
-  ]
+  ],
+  "source_errors": []
 }
