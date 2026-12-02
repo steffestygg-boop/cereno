@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "editorial_note": "Dokumenterade historiska fakta och uttryckligt prognosmarkerade framtidshändelser. Datum är Cerenos officiella uppgifter; kvartalsplacering av årsbaserade mål är endast visning.",
   "milestones": [
     {
@@ -301,8 +301,8 @@
       "date": "Q4 2028",
       "title": "EPIMODE fas IIb – topline",
       "body": "Cereno räknar med topline-data för CS1 i PAH under fjärde kvartalet 2028.",
-      "meaning": "Förutsätter rekrytering enligt plan; största kliniska värdemilstolpen.",
-      "url": "https://view.news.eu.nasdaq.com/view?id=bac2b3efd349cf90706b8cf56dc46c45d&lang=en&src=micro"
+      "meaning": "Målet förutsätter att rekryteringen går enligt plan och att nödvändig finansiering säkras.",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
     },
     {
       "era": "Q4 2028",
@@ -312,6 +312,26 @@
       "title": "Fenjas förlängda lån förfaller",
       "body": "105 Mkr av befintliga konvertibler får ny förfallodag efter genomförd emission; kan efter avtal förlängas till maj 2029.",
       "meaning": "Refinansiering/konvertering är separata framtida kassaflödesrisker.",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+    },
+    {
+      "era": "Q1 2029",
+      "track": "cs1",
+      "status": "future",
+      "date": "Q1 2029",
+      "title": "EPIMODE – studieperiodens slut",
+      "body": "Cereno räknar i finansieringsplanen med att studieperioden avslutas i Q1 2029.",
+      "meaning": "TO6-likviden är avsedd att bidra till finansieringen fram till denna punkt vid fulltecknad emission och fullt optionsutnyttjande.",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+    },
+    {
+      "era": "Q2 2029",
+      "track": "cs1",
+      "status": "future",
+      "date": "Q2 2029",
+      "title": "EPIMODE – planerad slutrapportering",
+      "body": "Cerenos finansieringsplan lägger slutrapporteringen i Q2 2029.",
+      "meaning": "TO7-likviden är avsedd att bidra till kostnaden vid fulltecknad emission och fullt optionsutnyttjande.",
       "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
     },
     {
