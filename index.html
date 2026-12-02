@@ -8,6 +8,35 @@
 <script src="./assets/week.js" defer></script>
 <style>.valuation-chart-panel svg{display:block;width:100%;height:auto}.valuation .valuation-chart-panel{background:#121f2b;border-radius:12px;padding:12px}.valuation-header,.valuation-legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.valuation-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.chart-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.chart-tile{background:var(--wash);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:12px;text-align:left;cursor:pointer}.chart-tile small,.chart-tile strong{display:block;color:inherit}.chart-tile strong{font-size:1.4rem}.valuation-point{cursor:pointer}</style>
 <script src="./assets/visits.js" defer></script>
+<style>
+.finance-summary .finance-kpis,
+.finance-summary .finance-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+}
+.finance-summary .finance-kpis { margin: 18px 0 24px; }
+.finance-summary .finance-kpis > div,
+.finance-summary .finance-study,
+.finance-summary .finance-notes > div {
+  padding: 14px 16px;
+  min-width: 0;
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 12px;
+}
+.finance-summary dt { font-weight: 600; }
+.finance-summary dd { margin: 6px 0 0; }
+.finance-summary dd strong { display: block; font-size: 1.4rem; line-height: 1.2; margin-bottom: 5px; }
+.finance-summary .finance-studies { display: grid; gap: 8px; margin: 0 0 16px; }
+.finance-summary .finance-study h4,
+.finance-summary .finance-notes h3 { margin: 0 0 6px; }
+.finance-summary .finance-study p,
+.finance-summary .finance-notes p { margin: 6px 0 0; }
+.finance-summary .finance-status { font-weight: 650; }
+.finance-summary .finance-sources { margin: 14px 0 0; font-size: 0.88em; }
+.finance-summary .finance-sources a { text-decoration: underline; text-underline-offset: .15em; }
+</style>
 </head><body class="desk">
 <!-- portfolio:masthead -->
 <a class="desk-skip" href="#stock-heading">Till huvudinnehållet</a>
@@ -23,6 +52,7 @@
 <nav class="desk-nav" aria-label="Avsnitt på sidan">
   <div class="desk-nav-inner">
     <div class="desk-tabs"><a href="#stock-heading">Aktien</a>
+<a href="#finance-heading">Finansiering</a>
 <a href="#weekly-heading">Senaste veckan</a>
 <a href="#milestones-heading">Milstolpar</a>
 <a href="#pipeline-heading">Kliniska program</a>
@@ -33,6 +63,7 @@
     <details class="desk-directory" id="avsnittsmeny">
       <summary><span class="desk-menu-icon" aria-hidden="true"></span>Alla avsnitt</summary>
       <div class="desk-directory-panel"><div class="desk-nav-group"><a href="#stock-heading">Aktien</a><ul><li><a href="#aktiedata">Aktiedata</a></li></ul></div>
+<div class="desk-nav-group"><a href="#finance-heading">Finansiering</a><ul><li><a href="#finance-studies">Studiefinansiering</a></li><li><a href="#finance-bridge">Kapital och skuld</a></li><li><a href="#finance-next">Nästa finansieringsbesked</a></li></ul></div>
 <div class="desk-nav-group"><a href="#weekly-heading">Senaste veckan</a><ul><li><a href="#weekly-history">Nyhetsarkiv per månad</a></li></ul></div>
 <div class="desk-nav-group"><a href="#milestones-heading">Milstolpar</a></div>
 <div class="desk-nav-group"><a href="#pipeline-heading">Kliniska program</a></div>
@@ -67,6 +98,48 @@
 <div class="market-metric"><span class="metric-label">Senast rapporterad kassa</span><strong>40,24 <small>Mkr</small></strong><a href="https://www.cerenoscientific.com/~/media/Files/C/cereno-scientific/corp/results-and-presentations/2026/Cereno%20Scientific%20Delarsrapport%20Q3%202026.pdf" target="_blank" rel="noopener">30 sep 2026 <span class="external-arrow" aria-hidden="true"></span></a></div>
 <div class="market-metric"><span class="metric-label">Status för emission</span><strong>Avsikt</strong><a href="https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek" target="_blank" rel="noopener">Villkor väntas i dec <span class="external-arrow" aria-hidden="true"></span></a></div></div>
 <p class="market-footline">Börskursen hämtas automatiskt från en extern kurskälla och visas med källtidsstämpel. Vid hämtningsfel ligger senast tillgängliga verifierade kurs kvar. Antal aktier och kassa avser Q3-rapporten.</p></section>
+
+<section class="finance-summary" data-surface="paper" data-nav-label="Finansiering" aria-labelledby="finance-heading">
+  <h2 id="finance-heading">Finansiering</h2>
+  <p class="section-intro">Cereno uppger att befintligt rörelsekapital inte räcker för kommande tolv månader. Den planerade emissionen ska främst finansiera EPIMODE fram till slutförd rekrytering. För hela studien bygger planen på ytterligare kapital.</p>
+  <dl class="finance-kpis">
+    <div><dt>Rapporterad kassa</dt><dd><strong>40,2 Mkr</strong>30 september 2026, koncernen.</dd></div>
+    <div><dt>Operativt kassaflöde + investeringar, Q3</dt><dd><strong>-57,7 Mkr</strong>−33,7 Mkr operativt och −24,0 Mkr från investeringar.</dd></div>
+    <div><dt>Bolagets finansieringshorisont</dt><dd><strong>In i Q1 2028</strong>Bolagets scenario vid fulltecknad emission. Utfallet avgör faktiskt kassautrymme.</dd></div>
+  </dl>
+  <h3 id="finance-studies" data-nav-child="Studiefinansiering">Studiefinansiering</h3>
+  <div class="finance-studies">
+    <div class="finance-study">
+      <h4>CS1 · EPIMODE fas IIb</h4>
+      <p class="finance-status">Villkorad finansiering</p>
+      <p>Vid fulltecknad emission bedömer Cereno att rekrytering och fortsatt drift in i Q1 2028 kan finansieras. TO6 planeras finansiera arbetet fram till topline (mål Q4 2028) och slutet av studieperioden. TO7 planeras bland annat finansiera slutrapporteringen. Pengarna beror på faktiskt optionsutnyttjande.</p>
+      <p class="finance-sources"><a href="https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek">Bolagets kapitalplan</a> · <a href="https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah">Studietidplan</a></p>
+    </div>
+    <div class="finance-study">
+      <h4>CS014 · planerad fas IIb</h4>
+      <p class="finance-status">Förberedelser i finansieringsplanen</p>
+      <p>Vid fulltecknad emission avsätts cirka 15 % av nettolikviden till förberedelser, till exempel tillverkning och CRO-arbete. Planen avsätter även villkorad optionslikvid till förberedelser. Vid delteckning utgår den öronmärkta posten i första steget.</p>
+      <p class="finance-sources"><a href="https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek">Användning av likvid</a></p>
+    </div>
+    <div class="finance-study">
+      <h4>CS585 · första kliniska studien</h4>
+      <p class="finance-status">Genomförande beroende av TO7</p>
+      <p>Vid fullteckning omfattar emissionen förberedelser, liksom TO6-scenariot. Den första fas I-studien ingår i planen för TO7 vid fulltecknad emission och fullt optionsutnyttjande.</p>
+      <p class="finance-sources"><a href="https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek">Användning av likvid</a></p>
+    </div>
+  </div>
+  <div class="finance-notes">
+    <div>
+      <h3 id="finance-bridge" data-nav-child="Kapital och skuld">Kapital och skuld</h3>
+      <p>Företrädesemissionen är aviserad till <strong>cirka 400 Mkr brutto</strong>. Fenja kan kvitta upp till 70 Mkr av befintlig skuld och den del som inte kvittas ska återbetalas kontant. Vid fullt emissionsbelopp blir tillskottet efter kvittning och återbetalning ungefär 330 Mkr före emissionskostnader och övriga avgifter. Omläggningen av 105 Mkr befintlig skuld och möjlig kredit om 70 Mkr i Q4 2027 är villkorade. <a href="#fin-title">Emissionsvillkor och Fenja-kalkyl</a></p>
+    </div>
+    <div>
+      <h3 id="finance-next" data-nav-child="Nästa finansieringsbesked">Nästa finansieringsbesked</h3>
+      <p>Extra stämman den <strong>15 december 2026</strong> behandlar emissionsbemyndigandet. Därefter väntas slutliga villkor omkring 17 december. Följ kontant teckning och möjlig optionslikvid under maj–juni och oktober–november 2027. Partnerskap kan minska kapitalbehovet, men framtida partnerbetalningar är obekräftade. <a href="#bankruptcy-title">Konkursbarometern och scenarier</a></p>
+    </div>
+  </div>
+  <p class="finance-sources">Källor kontrollerade <time datetime="2026-12-02">2 december 2026</time> · <a href="https://www.cerenoscientific.com/~/media/Files/C/cereno-scientific/corp/results-and-presentations/2026/Cereno%20Scientific%20Delarsrapport%20Q3%202026.pdf">Q3-rapporten</a> · <a href="https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek">Emissions- och lånebeskedet</a> · <a href="https://mfn.se/a/cereno-scientific/cereno-scientific-kallar-till-extra-bolagsstamma-1">Stämmokallelsen</a> · <a href="https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah">EPIMODE-tidplanen</a></p>
+</section>
 
 <section class="weekly-overview" data-surface="paper" data-nav-label="Senaste veckan" aria-labelledby="weekly-heading">
  <div class="weekly-head"><h2 id="weekly-heading">Senaste veckan</h2><p class="weekly-status" id="weekly-status" role="status">Hämtar nyheter …</p></div>
