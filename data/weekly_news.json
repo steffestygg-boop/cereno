@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-02T11:28:24+01:00",
+  "updated_at": "2026-12-02T17:02:01+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,8 +12,8 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-02",
-      "generated_at": "2026-12-02T11:28:24+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "generated_at": "2026-12-02T17:02:01+01:00",
+      "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 4 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
           "date": "2026-11-30",
@@ -68,10 +68,10 @@
       ],
       "updates": [
         {
-          "title": "Ny finansieringsvarning: Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - Dagens industri",
-          "detail": "Prioritet: bevakning. Läs varningsrutan och dess källa innan slutsatser dras.",
-          "kind": "varning",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWTAxNTBydHlpNmJOUDQtX3c1bmRELWRpellNQmFOSEhYRGRIMGxHcWlRQ0wwOFZkSkl2VzVVS3lOeldxdlZVUHBxR1cwb3d5VkhWVDJHd0RyTHBfemotTTI5UTlnX1JmWDBKWA?oc=5"
+          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
+          "detail": "Placerad: Q1 2029 (planerad).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         },
         {
           "title": "Milstolpe tillagd: Extra bolagsstämma om styrelseval",
@@ -84,6 +84,12 @@
           "detail": "Placerad: 18 nov 2026 (genomförd).",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
+        },
+        {
+          "title": "Milstolpe tillagd: EPIMODE – planerad slutrapportering",
+          "detail": "Placerad: Q2 2029 (planerad).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         }
       ],
       "omitted_events": 0,
@@ -144,8 +150,8 @@
             "level": "bevakning",
             "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGZjdVdjVWNHSURna1VrRWtLQ0xPNHRkV2NRamo4QnlhTEJsbUtpVW9meThLOUpna3dTWVUxMXlWYjZHRjNoaXJuc0JCWUUteERRRWlfd1EwSFBsdFFQT1NKVGpaRHdmSWJSeWJGQVRIVkZxXzFrc19xTFFYRUdSN1ctYWNPRkF1Q05YT0VkN1V3YU9aM1RqcXBLMkM1cS04bzU5Y0tUOG1nSHNranFRcFhPVkpuUQ?oc=5"
           },
-          "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - Dagens industri": {
-            "title": "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - Dagens industri",
+          "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - DI": {
+            "title": "Rubrik kräver faktagranskning: Cereno Scientifics handelsstopp hävs - DI",
             "level": "bevakning",
             "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWTAxNTBydHlpNmJOUDQtX3c1bmRELWRpellNQmFOSEhYRGRIMGxHcWlRQ0wwOFZkSkl2VzVVS3lOeldxdlZVUHBxR1cwb3d5VkhWVDJHd0RyTHBfemotTTI5UTlnX1JmWDBKWA?oc=5"
           },
@@ -328,12 +334,24 @@
             "date": "Q4 2028",
             "status": "future",
             "period": "Q4 2028",
-            "url": "https://view.news.eu.nasdaq.com/view?id=bac2b3efd349cf90706b8cf56dc46c45d&lang=en&src=micro"
+            "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
           },
           "Fenjas förlängda lån förfaller": {
             "date": "12 nov 2028",
             "status": "future",
             "period": "Q4 2028",
+            "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+          },
+          "EPIMODE – studieperiodens slut": {
+            "date": "Q1 2029",
+            "status": "future",
+            "period": "Q1 2029",
+            "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+          },
+          "EPIMODE – planerad slutrapportering": {
+            "date": "Q2 2029",
+            "status": "future",
+            "period": "Q2 2029",
             "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
           },
           "Prekliniska data på ASH": {
@@ -363,16 +381,19 @@
         "daterade milstolpar",
         "finansierings- och riskdata"
       ],
-      "source_errors": [],
+      "source_errors": [
+        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests",
+        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests"
+      ],
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade.",
       "stock_change": {
         "symbol": "CRNO-B.ST",
         "baseline_date": "2026-11-27",
         "baseline": 0.1799,
         "latest_date": "2026-12-02",
-        "latest": 0.2284,
-        "change_sek": 0.0485,
-        "change_percent": 26.96,
+        "latest": 0.244,
+        "change_sek": 0.0641,
+        "change_percent": 35.63,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
