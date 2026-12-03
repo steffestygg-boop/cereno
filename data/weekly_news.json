@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-03T08:18:00+01:00",
+  "updated_at": "2026-12-03T08:21:16+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,9 +12,78 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-03",
-      "generated_at": "2026-12-03T08:18:00+01:00",
+      "generated_at": "2026-12-03T08:21:15+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 5 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
+        {
+          "date": "2026-12-03",
+          "title": "Cereno Scientific erhåller första regulatoriska godkännandet i S... - MFN",
+          "category": "Regulatoriskt och patent",
+          "summary": "",
+          "source": "MFN",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONFQ0X2dKQ0pQd2tSUkJzZFRuZVhFLVZRa1E5RkRhOGc5Ykx3WHVMR3A2UXdUdHdic3gzeFE1WHkwMDlxd19WOWpvWkQ1YkNHdXRsRGRaWjh6RXNWaUtFYTV3Z0FHWWVtYnZ0UWlLZVpEaTFMMjNMQkNrcVg3Y29BYWxIRVRIaDNHdFBYWVo0U19fQ1lyZjBIZWk1eF9qVHJUZHFIQmtCc0N3ZklRN0c1ZDQ1QjEweksyWUxtYm9zZ00zeDN1eTlFS3QxV0h3el9vc2pFZTlfb1FVRlQxUlhEdzBMZlN4ZHFGQTBxQm9ETDY3VU1MQzhfYTBEZw?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONFQ0X2dKQ0pQd2tSUkJzZFRuZVhFLVZRa1E5RkRhOGc5Ykx3WHVMR3A2UXdUdHdic3gzeFE1WHkwMDlxd19WOWpvWkQ1YkNHdXRsRGRaWjh6RXNWaUtFYTV3Z0FHWWVtYnZ0UWlLZVpEaTFMMjNMQkNrcVg3Y29BYWxIRVRIaDNHdFBYWVo0U19fQ1lyZjBIZWk1eF9qVHJUZHFIQmtCc0N3ZklRN0c1ZDQ1QjEweksyWUxtYm9zZ00zeDN1eTlFS3QxV0h3el9vc2pFZTlfb1FVRlQxUlhEdzBMZlN4ZHFGQTBxQm9ETDY3VU1MQzhfYTBEZw?oc=5",
+              "title": "Cereno Scientific erhåller första regulatoriska godkännandet i S... - MFN",
+              "source": "MFN",
+              "language": "sv"
+            }
+          ],
+          "editorial_verified": false,
+          "match_titles": [
+            "cereno scientific erhåller första regulatoriska godkännandet i s"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Cereno Scientific Secures First Regulatory Approval in South Americ... - MFN",
+          "category": "Regulatoriskt och patent",
+          "summary": "",
+          "source": "MFN",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT0xUM2RydnloMU5sRzhKQjBBQkdMTDdnV2tCbnY3SmZvcm8yMHFMTDlCV1doQ0twMmdPV1UxSVcwb2JxM2pFajIzcHAtNDllRzBEd01ralpCTU9vZHh5Q0dwRE1nUFU1X01IZjN4aHFzT3JoOURWd2Q4UEJNQ1dnOVIzMDdjZlU3bmp4MkxmUUNlb0doazc0cnpuYWtNUl9EUExXY2xidEl3Qm5aVFlmQXpRTnVybFpwb1FLeVVtNVFndEdYdWxoYUc3dVYzN2F2amRUV21KYVNHZEQt?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT0xUM2RydnloMU5sRzhKQjBBQkdMTDdnV2tCbnY3SmZvcm8yMHFMTDlCV1doQ0twMmdPV1UxSVcwb2JxM2pFajIzcHAtNDllRzBEd01ralpCTU9vZHh5Q0dwRE1nUFU1X01IZjN4aHFzT3JoOURWd2Q4UEJNQ1dnOVIzMDdjZlU3bmp4MkxmUUNlb0doazc0cnpuYWtNUl9EUExXY2xidEl3Qm5aVFlmQXpRTnVybFpwb1FLeVVtNVFndEdYdWxoYUc3dVYzN2F2amRUV21KYVNHZEQt?oc=5",
+              "title": "Cereno Scientific Secures First Regulatory Approval in South Americ... - MFN",
+              "source": "MFN",
+              "language": "en"
+            }
+          ],
+          "editorial_verified": false,
+          "match_titles": [
+            "cereno scientific secures first regulatory approval in south americ"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Cereno får klartecken för EPIMODE i Argentina",
+          "category": "Övrigt",
+          "summary": "",
+          "source": "Biostock",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxRzhVREFBTklCX2lmRmVXeEdRVGdiZVlBTS0yRWFVUU1LOEJrcUVGZFZVdkFTRzZYcmpheFJUT2NpVk42OWJ2SGNla0FMc2xnWmJ5QmlDc1VOcmdyclQ1SE9NakVRbXJtUjJLT2RBbFhnbXpjZ2l1UXJlS2hpTGM?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxRzhVREFBTklCX2lmRmVXeEdRVGdiZVlBTS0yRWFVUU1LOEJrcUVGZFZVdkFTRzZYcmpheFJUT2NpVk42OWJ2SGNla0FMc2xnWmJ5QmlDc1VOcmdyclQ1SE9NakVRbXJtUjJLT2RBbFhnbXpjZ2l1UXJlS2hpTGM?oc=5",
+              "title": "Cereno får klartecken för EPIMODE i Argentina",
+              "source": "Biostock",
+              "language": "sv"
+            }
+          ],
+          "editorial_verified": false,
+          "match_titles": [
+            "cereno får klartecken för epimode i argentina"
+          ]
+        },
         {
           "date": "2026-12-03",
           "title": "Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
@@ -31,12 +100,6 @@
               "title": "Cereno Scientific erhåller första regulatoriska godkännandet i Sydamerika – ytterligare framsteg i den globala Fas IIb-studien EPIMODE",
               "source": "Cereno Scientific",
               "language": "sv"
-            },
-            {
-              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-secures-first-regulatory-approval-in-south-america-advancing-global-phase-iib-epimode-trial",
-              "title": "Cereno Scientific Secures First Regulatory Approval in South America, Advancing Global Phase IIb EPIMODE Trial",
-              "source": "Cereno Scientific",
-              "language": "en"
             }
           ],
           "details": "I USA är screening, rekrytering och randomiserad behandling igång. Cereno upprepar målen om upp till 15 aktiverade center vid utgången av 2026 och över hälften av de planerade centren vid utgången av Q1 2027. Målen om slutförd rekrytering under 2027 och topline i Q4 2028 förutsätter att rekryteringen fortskrider enligt plan och att nödvändig finansiering säkras.",
@@ -47,7 +110,8 @@
           ],
           "editorial_verified": true,
           "match_titles": [
-            "cereno får regulatoriskt klartecken för epimode i argentina"
+            "cereno får regulatoriskt klartecken för epimode i argentina",
+            "cereno scientific secures first regulatory approval in south america advancing global phase iib epimode trial"
           ]
         },
         {
@@ -103,14 +167,14 @@
       ],
       "updates": [
         {
-          "title": "Milstolpe tillagd: Extra bolagsstämma om styrelseval",
-          "detail": "Placerad: 15 dec 2026 (planerad).",
+          "title": "Milstolpe tillagd: Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
+          "detail": "Placerad: 3 dec 2026 (genomförd).",
           "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande"
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-erhaller-forsta-regulatoriska-godkannandet-i-sydamerika-ytterligare-framsteg-i-den-globala-fas-iib-studien-epimode"
         },
         {
-          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
-          "detail": "Placerad: Q1 2029 (planerad).",
+          "title": "Milstolpe tillagd: EPIMODE – planerad slutrapportering",
+          "detail": "Placerad: Q2 2029 (planerad).",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         },
@@ -121,16 +185,16 @@
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
         },
         {
-          "title": "Milstolpe tillagd: EPIMODE – planerad slutrapportering",
-          "detail": "Placerad: Q2 2029 (planerad).",
+          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
+          "detail": "Placerad: Q1 2029 (planerad).",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         },
         {
-          "title": "Milstolpe tillagd: Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
-          "detail": "Placerad: 3 dec 2026 (genomförd).",
+          "title": "Milstolpe tillagd: Extra bolagsstämma om styrelseval",
+          "detail": "Placerad: 15 dec 2026 (planerad).",
           "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-erhaller-forsta-regulatoriska-godkannandet-i-sydamerika-ytterligare-framsteg-i-den-globala-fas-iib-studien-epimode"
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande"
         }
       ],
       "omitted_events": 0,
@@ -428,19 +492,16 @@
         "daterade milstolpar",
         "finansierings- och riskdata"
       ],
-      "source_errors": [
-        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests",
-        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests"
-      ],
+      "source_errors": [],
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade.",
       "stock_change": {
         "symbol": "CRNO-B.ST",
         "baseline_date": "2026-11-27",
         "baseline": 0.1799,
-        "latest_date": "2026-12-02",
-        "latest": 0.244,
-        "change_sek": 0.0641,
-        "change_percent": 35.63,
+        "latest_date": "2026-12-01",
+        "latest": 0.226,
+        "change_sek": 0.0461,
+        "change_percent": 25.63,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
