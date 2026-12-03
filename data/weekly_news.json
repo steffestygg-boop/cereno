@@ -17,52 +17,6 @@
       "events": [
         {
           "date": "2026-12-03",
-          "title": "Cereno Scientific erhåller första regulatoriska godkännandet i S... - MFN",
-          "category": "Regulatoriskt och patent",
-          "summary": "",
-          "source": "MFN",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONFQ0X2dKQ0pQd2tSUkJzZFRuZVhFLVZRa1E5RkRhOGc5Ykx3WHVMR3A2UXdUdHdic3gzeFE1WHkwMDlxd19WOWpvWkQ1YkNHdXRsRGRaWjh6RXNWaUtFYTV3Z0FHWWVtYnZ0UWlLZVpEaTFMMjNMQkNrcVg3Y29BYWxIRVRIaDNHdFBYWVo0U19fQ1lyZjBIZWk1eF9qVHJUZHFIQmtCc0N3ZklRN0c1ZDQ1QjEweksyWUxtYm9zZ00zeDN1eTlFS3QxV0h3el9vc2pFZTlfb1FVRlQxUlhEdzBMZlN4ZHFGQTBxQm9ETDY3VU1MQzhfYTBEZw?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "sources": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONFQ0X2dKQ0pQd2tSUkJzZFRuZVhFLVZRa1E5RkRhOGc5Ykx3WHVMR3A2UXdUdHdic3gzeFE1WHkwMDlxd19WOWpvWkQ1YkNHdXRsRGRaWjh6RXNWaUtFYTV3Z0FHWWVtYnZ0UWlLZVpEaTFMMjNMQkNrcVg3Y29BYWxIRVRIaDNHdFBYWVo0U19fQ1lyZjBIZWk1eF9qVHJUZHFIQmtCc0N3ZklRN0c1ZDQ1QjEweksyWUxtYm9zZ00zeDN1eTlFS3QxV0h3el9vc2pFZTlfb1FVRlQxUlhEdzBMZlN4ZHFGQTBxQm9ETDY3VU1MQzhfYTBEZw?oc=5",
-              "title": "Cereno Scientific erhåller första regulatoriska godkännandet i S... - MFN",
-              "source": "MFN",
-              "language": "sv"
-            }
-          ],
-          "editorial_verified": false,
-          "match_titles": [
-            "cereno scientific erhåller första regulatoriska godkännandet i s"
-          ]
-        },
-        {
-          "date": "2026-12-03",
-          "title": "Cereno Scientific Secures First Regulatory Approval in South Americ... - MFN",
-          "category": "Regulatoriskt och patent",
-          "summary": "",
-          "source": "MFN",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT0xUM2RydnloMU5sRzhKQjBBQkdMTDdnV2tCbnY3SmZvcm8yMHFMTDlCV1doQ0twMmdPV1UxSVcwb2JxM2pFajIzcHAtNDllRzBEd01ralpCTU9vZHh5Q0dwRE1nUFU1X01IZjN4aHFzT3JoOURWd2Q4UEJNQ1dnOVIzMDdjZlU3bmp4MkxmUUNlb0doazc0cnpuYWtNUl9EUExXY2xidEl3Qm5aVFlmQXpRTnVybFpwb1FLeVVtNVFndEdYdWxoYUc3dVYzN2F2amRUV21KYVNHZEQt?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "sources": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT0xUM2RydnloMU5sRzhKQjBBQkdMTDdnV2tCbnY3SmZvcm8yMHFMTDlCV1doQ0twMmdPV1UxSVcwb2JxM2pFajIzcHAtNDllRzBEd01ralpCTU9vZHh5Q0dwRE1nUFU1X01IZjN4aHFzT3JoOURWd2Q4UEJNQ1dnOVIzMDdjZlU3bmp4MkxmUUNlb0doazc0cnpuYWtNUl9EUExXY2xidEl3Qm5aVFlmQXpRTnVybFpwb1FLeVVtNVFndEdYdWxoYUc3dVYzN2F2amRUV21KYVNHZEQt?oc=5",
-              "title": "Cereno Scientific Secures First Regulatory Approval in South Americ... - MFN",
-              "source": "MFN",
-              "language": "en"
-            }
-          ],
-          "editorial_verified": false,
-          "match_titles": [
-            "cereno scientific secures first regulatory approval in south americ"
-          ]
-        },
-        {
-          "date": "2026-12-03",
           "title": "Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
           "category": "Regulatoriskt och patent",
           "summary": "Argentina är det första deltagande landet i Sydamerika som godkänt fas IIb-studien EPIMODE. Förberedelser för centeraktivering kan fortsätta inför screening och rekrytering i landet.",
@@ -95,6 +49,7 @@
           "match_titles": [
             "cereno får klartecken för epimode i argentina",
             "cereno får regulatoriskt klartecken för epimode i argentina",
+            "cereno scientific erhåller första regulatoriska godkännandet i sydamerika ytterligare framsteg i den globala fas iib studien epimode",
             "cereno scientific secures first regulatory approval in south america advancing global phase iib epimode trial"
           ]
         },
