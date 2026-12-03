@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:18:00+01:00",
+  "updated_at": "2026-12-03T11:37:09+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -26,14 +26,17 @@
           "language": "sv"
         },
         {
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-secures-first-regulatory-approval-in-south-america-advancing-global-phase-iib-epimode-trial",
-          "title": "Cereno Scientific Secures First Regulatory Approval in South America, Advancing Global Phase IIb EPIMODE Trial",
-          "source": "Cereno Scientific",
-          "language": "en"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxRzhVREFBTklCX2lmRmVXeEdRVGdiZVlBTS0yRWFVUU1LOEJrcUVGZFZVdkFTRzZYcmpheFJUT2NpVk42OWJ2SGNla0FMc2xnWmJ5QmlDc1VOcmdyclQ1SE9NakVRbXJtUjJLT2RBbFhnbXpjZ2l1UXJlS2hpTGM?oc=5",
+          "title": "Cereno får klartecken för EPIMODE i Argentina",
+          "source": "Biostock",
+          "language": "sv"
         }
       ],
       "match_titles": [
-        "cereno får klartecken för epimode i argentina"
+        "cereno får klartecken för epimode i argentina",
+        "cereno får regulatoriskt klartecken för epimode i argentina",
+        "cereno scientific erhåller första regulatoriska godkännandet i sydamerika ytterligare framsteg i den globala fas iib studien epimode",
+        "cereno scientific secures first regulatory approval in south america advancing global phase iib epimode trial"
       ]
     },
     {
@@ -567,35 +570,6 @@
     },
     {
       "date": "2026-11-03",
-      "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
-      "category": "Handelsstopp",
-      "summary": "",
-      "source": "Aktiellt",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
-      "verified": false,
-      "origin": "rubrik",
-      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
-          "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
-          "source": "Aktiellt",
-          "language": ""
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
-          "title": "Cereno Scientifics aktie handelsstoppas på First North",
-          "source": "Börsvärlden",
-          "language": ""
-        }
-      ],
-      "match_titles": [
-        "cereno scientifics aktie handelsstoppas på first north",
-        "cereno scientifics aktie handelsstoppas på first north finwire smallcap aktiellt"
-      ]
-    },
-    {
-      "date": "2026-11-03",
       "title": "Cereno stärker patientkontakterna inför rekryteringen till EPIMODE",
       "category": "Studie och resultat",
       "summary": "",
@@ -614,6 +588,35 @@
       ],
       "match_titles": [
         "cereno stärker patientkontakterna inför rekryteringen till epimode"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Cereno Scientifics aktie handelsstoppas på First North",
+      "category": "Handelsstopp",
+      "summary": "",
+      "source": "Börsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
+      "verified": false,
+      "origin": "rubrik",
+      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
+          "title": "Cereno Scientifics aktie handelsstoppas på First North",
+          "source": "Börsvärlden",
+          "language": ""
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
+          "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
+          "source": "Aktiellt",
+          "language": ""
+        }
+      ],
+      "match_titles": [
+        "cereno scientifics aktie handelsstoppas på first north",
+        "cereno scientifics aktie handelsstoppas på first north finwire smallcap aktiellt"
       ]
     },
     {

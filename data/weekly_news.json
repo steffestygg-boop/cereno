@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-03T09:08:42+01:00",
+  "updated_at": "2026-12-03T11:37:12+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-03",
-      "generated_at": "2026-12-03T09:08:42+01:00",
+      "generated_at": "2026-12-03T11:37:12+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 5 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -37,6 +37,10 @@
               "title": "Cereno får klartecken för EPIMODE i Argentina",
               "source": "Biostock",
               "language": "sv"
+            },
+            {
+              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-secures-first-regulatory-approval-in-south-america-advancing-global-phase-iib-epimode-trial",
+              "language": ""
             }
           ],
           "details": "I USA är screening, rekrytering och randomiserad behandling igång. Förberedelser för centeraktivering fortsätter i Europa och de regulatoriska processerna pågår i övriga deltagande länder i Sydamerika. Cereno upprepar målen om upp till 15 aktiverade center vid utgången av 2026 och över hälften av de planerade centren vid utgången av Q1 2027. Målen om slutförd rekrytering under 2027 och topline i Q4 2028 förutsätter att rekryteringen fortskrider enligt plan och att nödvändig finansiering säkras.",
@@ -106,12 +110,6 @@
       ],
       "updates": [
         {
-          "title": "Milstolpe tillagd: Första patienten doserad i EPIMODE",
-          "detail": "Placerad: 18 nov 2026 (genomförd).",
-          "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
-        },
-        {
           "title": "Milstolpe tillagd: EPIMODE – planerad slutrapportering",
           "detail": "Placerad: Q2 2029 (planerad).",
           "kind": "milstolpe",
@@ -124,16 +122,22 @@
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande"
         },
         {
-          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
-          "detail": "Placerad: Q1 2029 (planerad).",
-          "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
-        },
-        {
           "title": "Milstolpe tillagd: Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
           "detail": "Placerad: 3 dec 2026 (genomförd).",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-erhaller-forsta-regulatoriska-godkannandet-i-sydamerika-ytterligare-framsteg-i-den-globala-fas-iib-studien-epimode"
+        },
+        {
+          "title": "Milstolpe tillagd: Första patienten doserad i EPIMODE",
+          "detail": "Placerad: 18 nov 2026 (genomförd).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
+        },
+        {
+          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
+          "detail": "Placerad: Q1 2029 (planerad).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         }
       ],
       "omitted_events": 0,
@@ -438,9 +442,9 @@
         "baseline_date": "2026-11-27",
         "baseline": 0.1799,
         "latest_date": "2026-12-03",
-        "latest": 0.2602,
-        "change_sek": 0.0803,
-        "change_percent": 44.64,
+        "latest": 0.2826,
+        "change_sek": 0.1027,
+        "change_percent": 57.09,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
