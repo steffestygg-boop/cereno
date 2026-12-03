@@ -1,7 +1,11 @@
 """Kontrollerar källmärkt Cereno-data och transparent Fenja-modell."""
 import json
 import pathlib
+import runpy
+import tempfile
 import unittest
+from io import BytesIO
+from unittest.mock import patch
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MODEL = json.loads((ROOT / "data" / "financing_model.json").read_text(encoding="utf-8"))
@@ -33,5 +37,38 @@ class TestFinance(unittest.TestCase):
         self.assertEqual(cs014["currentQuarter"], "Q3 2027")
         self.assertEqual(cs014["delayQuarters"], 2)
         self.assertTrue(any(m["status"] == "future" and "Q4 2028" in m["date"] for m in entries))
+
+    def test_scanner_keeps_new_headlines_and_skips_reviewed_coverage(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            (root / "scripts").mkdir()
+            (root / "data").mkdir()
+            scanner = root / "scripts" / "check_financing_signals.py"
+            scanner.write_text((ROOT / "scripts" / scanner.name).read_text())
+            finance = root / "data" / "financing.json"
+            finance.write_text("{}")
+            review = {
+                "reviewed_urls": ["https://example.com/original"],
+                "reviewed_rss_sources": {
+                    "https://example.com/known": "https://example.com/original",
+                    "https://example.com/new": "https://example.com/unreviewed",
+                },
+            }
+            (finance.parent / "news_review.json").write_text(json.dumps(review))
+            items = "".join(
+                f"<item><title>Cereno finansiering {name}</title>"
+                f"<link>https://example.com/{name}</link></item>"
+                for name in ("known", "new", "unmapped")
+            )
+            with patch("urllib.request.urlopen", return_value=BytesIO(
+                f"<rss><channel>{items}</channel></rss>".encode()
+            )):
+                runpy.run_path(str(scanner), run_name="__main__")
+            pending = json.loads(finance.read_text())["review_needed"]
+            self.assertEqual(
+                [item["source"] for item in pending],
+                ["https://example.com/new", "https://example.com/unmapped"],
+            )
+
 if __name__ == "__main__":
     unittest.main()

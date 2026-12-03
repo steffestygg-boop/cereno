@@ -16,6 +16,12 @@ URL = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
     {"q": QUERY, "hl": "sv", "gl": "SE", "ceid": "SE:sv"}
 )
 data = json.loads(FILE.read_text(encoding="utf-8"))
+review_log = json.loads((FILE.parent / "news_review.json").read_text(encoding="utf-8"))
+reviewed_urls = set(review_log.get("reviewed_urls", []))
+reviewed_coverage = {
+    url for url, original in review_log.get("reviewed_rss_sources", {}).items()
+    if original in reviewed_urls
+}
 base = [a for a in data.get("alerts", []) if not a.get("auto_id")]
 now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 reviews = []
@@ -27,7 +33,7 @@ try:
     for item in root.findall("./channel/item"):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
-        if not link or "cereno" not in title.casefold() or link in seen:
+        if not link or "cereno" not in title.casefold() or link in seen or link in reviewed_coverage:
             continue
         if not re.search(r"emission|teckningskurs|konvertib|fenja|handelsstopp|finansier|kapitalbehov|likviditet|studieförsening|försenad|skulder|betalningsanstånd|partneravtal", title, re.I):
             continue
@@ -57,7 +63,7 @@ except (OSError, ValueError, ET.ParseError) as error:
     data["automated_checked"] = False
     data["failed_sources"] = [str(error)[:140]]
     # Bevara föregående rubrikträffar om nätverket är otillgängligt.
-    reviews = [a for a in data.get("alerts", []) if a.get("auto_id")][:6]
+    reviews = [a for a in data.get("alerts", []) if a.get("auto_id") and a["auto_id"] not in reviewed_coverage][:6]
 data["alerts"] = base + reviews
 data["automated_checked_at"] = now
 data["review_needed"] = [
