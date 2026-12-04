@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-04",
   "editorial_policy": "Kort med konkreta tal direkt. Fördjupning i klickbar dialog. Redaktionella uppgifter källgranskade mot varje primärkälla. Framtida RSS-rubriker får inte automatiskt felaktiga fakta.",
   "by_title": {
     "Avsikt till emission om 400 Mkr": {
@@ -200,6 +200,17 @@
         "Nästa steg i Argentina: slutföra förberedelser för centeraktivering, därefter screening och rekrytering"
       ],
       "additional_source_url": "https://mfn.se/a/cereno-scientific/cereno-scientific-secures-first-regulatory-approval-in-south-america-advancing-global-phase-iib-epimode-trial"
+    },
+    "Cereno Scientific stärker patentskyddet för läkemedelskandidaten CS1 i Kanada": {
+      "title": "Cereno får kompletterande CS1-patent i Kanada",
+      "summary": "Kanadas patentverk har beviljat CS1-patent CA 3234641 i den andra patentfamiljen. Det kompletterar ett tidigare kanadensiskt patent inom samma familj och breddar skyddet för CS1 i Kanada.",
+      "details": "Cereno anger patentskydd till 2035 för den andra patentfamiljen och till 2037 för den tredje, exklusive eventuella förlängningar. Ytterligare PAH-ansökningar kan vid beviljande ge skydd till 2046. Bolaget upprepar målen för EPIMODE om slutförd rekrytering 2027 och övergripande resultat Q4 2028, förutsatt rekrytering enligt plan och säkrad finansiering.",
+      "source_url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada",
+      "key_facts": [
+        "Kanada: beviljat patent CA 3234641 i den andra CS1-patentfamiljen",
+        "Andra och tredje patentfamiljen: skydd till 2035 respektive 2037 enligt bolaget",
+        "PAH-skydd till 2046 förutsätter att ytterligare ansökningar beviljas"
+      ]
     }
   }
 }

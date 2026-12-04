@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-04T10:02:49+01:00",
+  "updated_at": "2026-12-04T14:53:36+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,9 +12,40 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-04",
-      "generated_at": "2026-12-04T10:02:49+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 5 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "generated_at": "2026-12-04T14:53:28+01:00",
+      "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 6 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
+        {
+          "date": "2026-12-04",
+          "title": "Cereno får kompletterande CS1-patent i Kanada",
+          "category": "Regulatoriskt och patent",
+          "summary": "Kanadas patentverk har beviljat CS1-patent CA 3234641 i den andra patentfamiljen. Det kompletterar ett tidigare kanadensiskt patent inom samma familj och breddar skyddet för CS1 i Kanada.",
+          "source": "Källbelagd milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada",
+          "verified": true,
+          "origin": "milstolpe",
+          "source_note": "Manuellt källgranskad post",
+          "sources": [
+            {
+              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada",
+              "title": "Cereno Scientific stärker patentskyddet för läkemedelskandidaten CS1 i Kanada",
+              "source": "Cereno Scientific",
+              "language": "sv"
+            }
+          ],
+          "details": "Cereno anger patentskydd till 2035 för den andra patentfamiljen och till 2037 för den tredje, exklusive eventuella förlängningar. Ytterligare PAH-ansökningar kan vid beviljande ge skydd till 2046. Bolaget upprepar målen för EPIMODE om slutförd rekrytering 2027 och övergripande resultat Q4 2028, förutsatt rekrytering enligt plan och säkrad finansiering.",
+          "importance": "",
+          "key_facts": [
+            "Kanada: beviljat patent CA 3234641 i den andra CS1-patentfamiljen",
+            "Andra och tredje patentfamiljen: skydd till 2035 respektive 2037 enligt bolaget",
+            "PAH-skydd till 2046 förutsätter att ytterligare ansökningar beviljas"
+          ],
+          "editorial_verified": true,
+          "match_titles": [
+            "cereno får kompletterande cs1 patent i kanada",
+            "cereno scientific stärker patentskyddet för läkemedelskandidaten cs1 i kanada"
+          ]
+        },
         {
           "date": "2026-12-03",
           "title": "Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
@@ -138,6 +169,12 @@
           "detail": "Placerad: Q1 2029 (planerad).",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+        },
+        {
+          "title": "Milstolpe tillagd: Cereno får kompletterande CS1-patent i Kanada",
+          "detail": "Placerad: 4 dec 2026 (genomförd).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada"
         }
       ],
       "omitted_events": 0,
@@ -284,6 +321,12 @@
             "status": "done",
             "period": "Q4 2026",
             "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-erhaller-forsta-regulatoriska-godkannandet-i-sydamerika-ytterligare-framsteg-i-den-globala-fas-iib-studien-epimode"
+          },
+          "Cereno får kompletterande CS1-patent i Kanada": {
+            "date": "4 dec 2026",
+            "status": "done",
+            "period": "Q4 2026",
+            "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada"
           },
           "Upp till 15 EPIMODE-center aktiva": {
             "date": "Q4 2026",

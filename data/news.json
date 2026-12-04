@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-04T10:00:04+01:00",
+  "updated_at": "2026-12-04T14:53:28+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
+    {
+      "date": "2026-12-04",
+      "title": "Cereno får kompletterande CS1-patent i Kanada",
+      "category": "Regulatoriskt och patent",
+      "summary": "Kanadas patentverk har beviljat CS1-patent CA 3234641 i den andra patentfamiljen. Det kompletterar ett tidigare kanadensiskt patent inom samma familj och breddar skyddet för CS1 i Kanada.",
+      "source": "Cereno Scientific",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada",
+      "verified": true,
+      "origin": "källgranskad",
+      "source_note": "Manuellt källgranskad post",
+      "details": "Cereno anger patentskydd till 2035 för den andra patentfamiljen och till 2037 för den tredje, exklusive eventuella förlängningar. Ytterligare PAH-ansökningar kan vid beviljande ge skydd till 2046. Bolaget upprepar målen för EPIMODE om slutförd rekrytering 2027 och övergripande resultat Q4 2028, förutsatt rekrytering enligt plan och säkrad finansiering.",
+      "key_facts": [
+        "Kanada: beviljat patent CA 3234641 i den andra CS1-patentfamiljen",
+        "Andra och tredje patentfamiljen: skydd till 2035 respektive 2037 enligt bolaget",
+        "PAH-skydd till 2046 förutsätter att ytterligare ansökningar beviljas"
+      ],
+      "editorial_verified": true,
+      "published_at": "2026-12-04 12:00:00",
+      "sources": [
+        {
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada",
+          "title": "Cereno Scientific stärker patentskyddet för läkemedelskandidaten CS1 i Kanada",
+          "source": "Cereno Scientific",
+          "language": "sv"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
