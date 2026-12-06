@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-06T09:44:17+01:00",
+  "updated_at": "2026-12-06T09:46:33+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "generated_at": "2026-12-06T09:44:17+01:00",
+      "generated_at": "2026-12-06T09:46:32+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande. Dessutom finns 6 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -142,6 +142,18 @@
       ],
       "updates": [
         {
+          "title": "Milstolpe tillagd: Första patienten doserad i EPIMODE",
+          "detail": "Placerad: 18 nov 2026 (genomförd).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
+        },
+        {
+          "title": "Milstolpe tillagd: EPIMODE – planerad slutrapportering",
+          "detail": "Placerad: Q2 2029 (planerad).",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
+        },
+        {
           "title": "Milstolpe tillagd: Extra bolagsstämma om styrelseval",
           "detail": "Placerad: 15 dec 2026 (planerad).",
           "kind": "milstolpe",
@@ -154,28 +166,16 @@
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-erhaller-forsta-regulatoriska-godkannandet-i-sydamerika-ytterligare-framsteg-i-den-globala-fas-iib-studien-epimode"
         },
         {
-          "title": "Milstolpe tillagd: Första patienten doserad i EPIMODE",
-          "detail": "Placerad: 18 nov 2026 (genomförd).",
+          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
+          "detail": "Placerad: Q1 2029 (planerad).",
           "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-nar-viktig-klinisk-milstolpe-nar-forsta-patienten-doseras-i-den-globala-fas-iib-studien-epimode-med-cs1-vid-pah"
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         },
         {
           "title": "Milstolpe tillagd: Cereno får kompletterande CS1-patent i Kanada",
           "detail": "Placerad: 4 dec 2026 (genomförd).",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-starker-patentskyddet-for-lakemedelskandidaten-cs1-i-kanada"
-        },
-        {
-          "title": "Milstolpe tillagd: EPIMODE – planerad slutrapportering",
-          "detail": "Placerad: Q2 2029 (planerad).",
-          "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
-        },
-        {
-          "title": "Milstolpe tillagd: EPIMODE – studieperiodens slut",
-          "detail": "Placerad: Q1 2029 (planerad).",
-          "kind": "milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-avser-genomfora-en-foretradesemission-av-units-om-cirka-400-msek-med-fokus-pa-den-globala-fas-iib-studien-epimode-och-erhaller-forlangd-lanefinansiering-om-upp-till-175-msek"
         }
       ],
       "omitted_events": 0,
