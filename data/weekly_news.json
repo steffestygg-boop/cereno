@@ -17,29 +17,6 @@
       "events": [
         {
           "date": "2026-12-07",
-          "title": "Cereno får klartecken för EPIMODE i Europa",
-          "category": "Övrigt",
-          "summary": "",
-          "source": "Biostock",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNFZrcUFQVHg4WnlrU1FNTUkwY3dpSWFQc3pHY0JreC1NY3hyMEZ3dXNiNzFrQi1xcWotNjNLSU9HTUNfM3lQZlU4RmpvVnB6VHFuUXFrZnVPM2I2RzdvazVQa09ZNV8wbkY1ZUI3RHJGWnJ5c01CRnJsUQ?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "sources": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNFZrcUFQVHg4WnlrU1FNTUkwY3dpSWFQc3pHY0JreC1NY3hyMEZ3dXNiNzFrQi1xcWotNjNLSU9HTUNfM3lQZlU4RmpvVnB6VHFuUXFrZnVPM2I2RzdvazVQa09ZNV8wbkY1ZUI3RHJGWnJ5c01CRnJsUQ?oc=5",
-              "title": "Cereno får klartecken för EPIMODE i Europa",
-              "source": "Biostock",
-              "language": "sv"
-            }
-          ],
-          "editorial_verified": false,
-          "match_titles": [
-            "cereno får klartecken för epimode i europa"
-          ]
-        },
-        {
-          "date": "2026-12-07",
           "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
           "category": "Regulatoriskt och patent",
           "summary": "Alla åtta deltagande europeiska länder har godkänt fas IIb-studien EPIMODE med CS1 vid PAH. Avtalsarbete och praktiska förberedelser återstår före centeraktivering, screening och rekrytering.",
@@ -54,6 +31,12 @@
               "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
               "source": "MFN · bolagets pressmeddelande",
               "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNFZrcUFQVHg4WnlrU1FNTUkwY3dpSWFQc3pHY0JreC1NY3hyMEZ3dXNiNzFrQi1xcWotNjNLSU9HTUNfM3lQZlU4RmpvVnB6VHFuUXFrZnVPM2I2RzdvazVQa09ZNV8wbkY1ZUI3RHJGWnJ5c01CRnJsUQ?oc=5",
+              "title": "Cereno får klartecken för EPIMODE i Europa",
+              "source": "Biostock",
+              "language": "sv"
             }
           ],
           "details": "Klartecknen gäller Tjeckien, Frankrike, Tyskland, Grekland, Italien, Polen, Spanien och Turkiet. Screening, rekrytering och randomiserad behandling pågår i USA. Argentina har tidigare godkänt studien. Myndighetsprocesserna fortsätter i övriga deltagande sydamerikanska länder. Cereno upprepar målen om upp till 15 aktiva center vid utgången av 2026, över hälften av det globala nätverket vid utgången av Q1 2027, slutförd rekrytering under 2027 och topline i Q4 2028. De två sista målen förutsätter att rekryteringen fortskrider enligt plan och att finansiering säkras.",
@@ -67,7 +50,8 @@
           "match_titles": [
             "cereno får regulatoriskt klartecken för epimode i åtta europeiska länder",
             "cereno scientific advances global phase iib epimode trial with regulatory approval in all eight participating european countries",
-            "cereno scientific tar ytterligare steg framåt i den globala fas iib studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder"
+            "cereno scientific tar ytterligare steg framåt i den globala fas iib studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+            "cereno får klartecken för epimode i europa"
           ]
         }
       ],
