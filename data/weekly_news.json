@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-07T08:20:35+01:00",
+  "updated_at": "2026-12-07T08:21:50+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,31 +12,48 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-07",
-      "generated_at": "2026-12-07T08:20:30+01:00",
+      "generated_at": "2026-12-07T08:21:50+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
+        {
+          "date": "2026-12-07",
+          "title": "Cereno får klartecken för EPIMODE i Europa",
+          "category": "Övrigt",
+          "summary": "",
+          "source": "Biostock",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNFZrcUFQVHg4WnlrU1FNTUkwY3dpSWFQc3pHY0JreC1NY3hyMEZ3dXNiNzFrQi1xcWotNjNLSU9HTUNfM3lQZlU4RmpvVnB6VHFuUXFrZnVPM2I2RzdvazVQa09ZNV8wbkY1ZUI3RHJGWnJ5c01CRnJsUQ?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNFZrcUFQVHg4WnlrU1FNTUkwY3dpSWFQc3pHY0JreC1NY3hyMEZ3dXNiNzFrQi1xcWotNjNLSU9HTUNfM3lQZlU4RmpvVnB6VHFuUXFrZnVPM2I2RzdvazVQa09ZNV8wbkY1ZUI3RHJGWnJ5c01CRnJsUQ?oc=5",
+              "title": "Cereno får klartecken för EPIMODE i Europa",
+              "source": "Biostock",
+              "language": "sv"
+            }
+          ],
+          "editorial_verified": false,
+          "match_titles": [
+            "cereno får klartecken för epimode i europa"
+          ]
+        },
         {
           "date": "2026-12-07",
           "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
           "category": "Regulatoriskt och patent",
           "summary": "Alla åtta deltagande europeiska länder har godkänt fas IIb-studien EPIMODE med CS1 vid PAH. Avtalsarbete och praktiska förberedelser återstår före centeraktivering, screening och rekrytering.",
-          "source": "Källbelagd milstolpe",
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
+          "source": "MFN · bolagets pressmeddelande",
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
           "verified": true,
           "origin": "milstolpe",
           "source_note": "Manuellt källgranskad post",
           "sources": [
             {
-              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
-              "title": "Cereno Scientific Advances Global Phase IIb EPIMODE Trial with Regulatory Approval in All Eight Participating European Countries",
-              "source": "Cereno Scientific",
-              "language": "en"
-            },
-            {
-              "url": "https://www.cerenoscientific.com/en/newsroom/press-releases?slug=cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
-              "title": "Cereno Scientific Advances Global Phase IIb EPIMODE Trial with Regulatory Approval in All Eight Participating European Countries",
-              "source": "Cereno Scientific",
-              "language": "en"
+              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
+              "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
             }
           ],
           "details": "Klartecknen gäller Tjeckien, Frankrike, Tyskland, Grekland, Italien, Polen, Spanien och Turkiet. Screening, rekrytering och randomiserad behandling pågår i USA. Argentina har tidigare godkänt studien. Myndighetsprocesserna fortsätter i övriga deltagande sydamerikanska länder. Cereno upprepar målen om upp till 15 aktiva center vid utgången av 2026, över hälften av det globala nätverket vid utgången av Q1 2027, slutförd rekrytering under 2027 och topline i Q4 2028. De två sista målen förutsätter att rekryteringen fortskrider enligt plan och att finansiering säkras.",
@@ -49,7 +66,8 @@
           "editorial_verified": true,
           "match_titles": [
             "cereno får regulatoriskt klartecken för epimode i åtta europeiska länder",
-            "cereno scientific advances global phase iib epimode trial with regulatory approval in all eight participating european countries"
+            "cereno scientific advances global phase iib epimode trial with regulatory approval in all eight participating european countries",
+            "cereno scientific tar ytterligare steg framåt i den globala fas iib studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder"
           ]
         }
       ],
@@ -353,9 +371,7 @@
         "daterade milstolpar",
         "finansierings- och riskdata"
       ],
-      "source_errors": [
-        "Nätkontroll avstängd"
-      ],
+      "source_errors": [],
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade.",
       "stock_change": {
         "unavailable": true,
@@ -2191,5 +2207,12 @@
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade."
     }
   ],
-  "pending_reviews": []
+  "pending_reviews": [
+    {
+      "date": "2026-12-07",
+      "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
+      "origin": "bolagsflöde"
+    }
+  ]
 }
