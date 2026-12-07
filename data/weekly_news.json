@@ -29,7 +29,7 @@
             {
               "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
               "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
-              "source": "MFN · bolagets pressmeddelande",
+              "source": "Cereno Scientific",
               "language": "sv"
             },
             {
@@ -42,6 +42,12 @@
               "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
               "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
               "source": "Dokumenterad milstolpe",
+              "language": "sv"
+            },
+            {
+              "url": "https://www.cerenoscientific.se/sv/nyhetsrum/pressmeddelanden?slug=cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
+              "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+              "source": "Cereno Scientific",
               "language": "sv"
             }
           ],
@@ -57,7 +63,8 @@
             "cereno får klartecken för epimode i europa",
             "cereno får regulatoriskt klartecken för epimode i åtta europeiska länder",
             "cereno scientific advances global phase iib epimode trial with regulatory approval in all eight participating european countries",
-            "cereno scientific tar ytterligare steg framåt i den globala fas iib studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder"
+            "cereno scientific tar ytterligare steg framåt i den globala fas iib studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+            "cereno scientific tar ytterligare steg framåt i den globala fas iib-studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder"
           ]
         }
       ],
@@ -2204,12 +2211,5 @@
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade."
     }
   ],
-  "pending_reviews": [
-    {
-      "date": "2026-12-07",
-      "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
-      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
-      "origin": "bolagsflöde"
-    }
-  ]
+  "pending_reviews": []
 }
