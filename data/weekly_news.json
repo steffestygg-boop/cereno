@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-07T10:24:04+01:00",
+  "updated_at": "2026-12-07T10:26:43+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-07",
-      "generated_at": "2026-12-07T10:24:04+01:00",
+      "generated_at": "2026-12-07T10:26:43+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -39,15 +39,15 @@
               "language": "sv"
             },
             {
-              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
-              "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
-              "source": "Dokumenterad milstolpe",
-              "language": "sv"
-            },
-            {
               "url": "https://www.cerenoscientific.se/sv/nyhetsrum/pressmeddelanden?slug=cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
               "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
               "source": "Cereno Scientific",
+              "language": "sv"
+            },
+            {
+              "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
+              "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
+              "source": "Dokumenterad milstolpe",
               "language": "sv"
             }
           ],
@@ -375,9 +375,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.348,
         "latest_date": "2026-12-07",
-        "latest": 0.3882,
-        "change_sek": 0.0402,
-        "change_percent": 11.55,
+        "latest": 0.3918,
+        "change_sek": 0.0438,
+        "change_percent": 12.59,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
