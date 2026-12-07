@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:18:13+01:00",
+  "updated_at": "2026-12-07T10:24:02+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -7,8 +7,8 @@
       "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
       "category": "Regulatoriskt och patent",
       "summary": "Alla åtta deltagande europeiska länder har godkänt fas IIb-studien EPIMODE med CS1 vid PAH. Avtalsarbete och praktiska förberedelser återstår före centeraktivering, screening och rekrytering.",
-      "source": "Cereno Scientific",
-      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
       "verified": true,
       "origin": "källgranskad",
       "source_note": "Manuellt källgranskad post",
@@ -21,16 +21,10 @@
       "editorial_verified": true,
       "sources": [
         {
-          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
-          "title": "Cereno Scientific Advances Global Phase IIb EPIMODE Trial with Regulatory Approval in All Eight Participating European Countries",
-          "source": "Cereno Scientific",
-          "language": "en"
-        },
-        {
-          "url": "https://www.cerenoscientific.com/en/newsroom/press-releases?slug=cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
-          "title": "Cereno Scientific Advances Global Phase IIb EPIMODE Trial with Regulatory Approval in All Eight Participating European Countries",
-          "source": "Cereno Scientific",
-          "language": "en"
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
+          "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JNFZrcUFQVHg4WnlrU1FNTUkwY3dpSWFQc3pHY0JreC1NY3hyMEZ3dXNiNzFrQi1xcWotNjNLSU9HTUNfM3lQZlU4RmpvVnB6VHFuUXFrZnVPM2I2RzdvazVQa09ZNV8wbkY1ZUI3RHJGWnJ5c01CRnJsUQ?oc=5",
@@ -40,9 +34,10 @@
         }
       ],
       "match_titles": [
+        "cereno får klartecken för epimode i europa",
         "cereno får regulatoriskt klartecken för epimode i åtta europeiska länder",
         "cereno scientific advances global phase iib epimode trial with regulatory approval in all eight participating european countries",
-        "cereno får klartecken för epimode i europa"
+        "cereno scientific tar ytterligare steg framåt i den globala fas iib studien epimode med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder"
       ]
     },
     {
@@ -671,35 +666,6 @@
     },
     {
       "date": "2026-11-03",
-      "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
-      "category": "Handelsstopp",
-      "summary": "",
-      "source": "Aktiellt",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
-      "verified": false,
-      "origin": "rubrik",
-      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
-          "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
-          "source": "Aktiellt",
-          "language": ""
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
-          "title": "Cereno Scientifics aktie handelsstoppas på First North",
-          "source": "Börsvärlden",
-          "language": ""
-        }
-      ],
-      "match_titles": [
-        "cereno scientifics aktie handelsstoppas på first north",
-        "cereno scientifics aktie handelsstoppas på first north finwire smallcap aktiellt"
-      ]
-    },
-    {
-      "date": "2026-11-03",
       "title": "Cereno stärker patientkontakterna inför rekryteringen till EPIMODE",
       "category": "Studie och resultat",
       "summary": "",
@@ -718,6 +684,35 @@
       ],
       "match_titles": [
         "cereno stärker patientkontakterna inför rekryteringen till epimode"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Cereno Scientifics aktie handelsstoppas på First North",
+      "category": "Handelsstopp",
+      "summary": "",
+      "source": "Börsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
+      "verified": false,
+      "origin": "rubrik",
+      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUUyZDcwYWNRRFdmQVA3RC14MGtQa2g3MUM0Ynp6dlZSc3lmZ1Y1akVVSXRxSjhRVHlPT09fTkpLTnNNSGxOSHk4WEFBS1diQmlyZ3BsRmZaSzBmRUkyQnBZVHljV1kxUGlXeVpZWFdnSHZwZHdOVDAyWWNxQzlhZDZXYTI4eEdzT0tqUkItMDY?oc=5",
+          "title": "Cereno Scientifics aktie handelsstoppas på First North",
+          "source": "Börsvärlden",
+          "language": ""
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdFREeGxpbjNrQ3N3TTBTcWRmdk1KbEh3RS1qdGw1SU9lcW1GTExfUEp1dnZyZmtyMnNpa2dCbUgwaXRHMV9EYTJ0WHBIZXktb2s2U2YtYnE2UzZXNUZv?oc=5",
+          "title": "Cereno Scientifics aktie handelsstoppas på First North (FinWire Smallcap) - Aktiellt",
+          "source": "Aktiellt",
+          "language": ""
+        }
+      ],
+      "match_titles": [
+        "cereno scientifics aktie handelsstoppas på first north",
+        "cereno scientifics aktie handelsstoppas på first north finwire smallcap aktiellt"
       ]
     },
     {
@@ -1024,5 +1019,12 @@
     }
   ],
   "source_errors": [],
-  "pending_reviews": []
+  "pending_reviews": [
+    {
+      "date": "2026-12-07",
+      "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
+      "origin": "bolagsflöde"
+    }
+  ]
 }
