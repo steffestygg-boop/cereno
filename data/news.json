@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:24:02+01:00",
+  "updated_at": "2026-12-08T09:57:36+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -36,6 +36,12 @@
           "url": "https://www.cerenoscientific.se/sv/nyhetsrum/pressmeddelanden?slug=cereno-scientific-tar-ytterligare-steg-framat-i-den-globala-fas-iib-studien-epimode-med-regulatoriskt-godkannande-i-samtliga-atta-deltagande-europeiska-lander",
           "title": "Cereno Scientific tar ytterligare steg framåt i den globala Fas IIb-studien EPIMODE med regulatoriskt godkännande i samtliga åtta deltagande europeiska länder",
           "source": "Cereno Scientific",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-advances-global-phase-iib-epimode-trial-with-regulatory-approval-in-all-eight-participating-european-countries",
+          "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",
+          "source": "Dokumenterad milstolpe",
           "language": "sv"
         }
       ],
