@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-09T10:51:11+01:00",
+  "updated_at": "2026-12-09T16:27:44+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-09",
-      "generated_at": "2026-12-09T10:51:11+01:00",
+      "generated_at": "2026-12-09T16:27:43+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -375,9 +375,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.348,
         "latest_date": "2026-12-09",
-        "latest": 0.262,
-        "change_sek": -0.086,
-        "change_percent": -24.71,
+        "latest": 0.2524,
+        "change_sek": -0.0956,
+        "change_percent": -27.47,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
