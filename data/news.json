@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-11T10:43:58+01:00",
+  "updated_at": "2026-12-11T13:20:13+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Cereno presenterade EPIMODE-studiens design vid CVCT",
+      "category": "Klinisk utveckling",
+      "summary": "Det primära effektmåttet, förändring i lungkärlsmotstånd (PVR), utvärderas efter 36 veckor. Därefter följer 16 veckor efter ny randomisering.",
+      "source": "Cereno Scientific",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-presenterar-epimode-studiens-design-och-bidrar-till-expertdiskussioner-om-framtidens-pah-behandling-vid-global-cvct-forum-2026",
+      "verified": true,
+      "origin": "källgranskad",
+      "source_note": "Manuellt källgranskad post",
+      "match_titles": [
+        "cereno presenterade epimode studiens design vid cvct",
+        "cereno scientific presenterar epimode studiens design och bidrar till expertdiskussioner om framtidens pah behandling vid global cvct forum 2026",
+        "cereno scientific presents epimode trial design and contributes to expert discussions on the future of pah treatment at global cvct forum 2026"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-presenterar-epimode-studiens-design-och-bidrar-till-expertdiskussioner-om-framtidens-pah-behandling-vid-global-cvct-forum-2026",
+          "title": "Cereno presenterade EPIMODE-studiens design vid CVCT",
+          "source": "Cereno Scientific",
+          "language": ""
+        }
+      ],
+      "details": "Två doser av CS1 jämförs med placebo som tillägg till stabil standardbehandling, som kan inkludera sotatercept. Postern presenterades vid CVCT i Washington den 7–9 december och beskrev studiedesignen. Cereno upprepade målen om slutförd rekrytering under 2027 och topline under Q4 2028.",
+      "importance": "",
+      "key_facts": [],
+      "editorial_verified": true
+    },
     {
       "date": "2026-12-07",
       "title": "Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder",

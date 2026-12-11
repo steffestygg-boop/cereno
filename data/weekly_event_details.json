@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-11",
   "editorial_policy": "Kort med konkreta tal direkt. Fördjupning i klickbar dialog. Redaktionella uppgifter källgranskade mot varje primärkälla. Framtida RSS-rubriker får inte automatiskt felaktiga fakta.",
   "by_title": {
     "Avsikt till emission om 400 Mkr": {
@@ -236,6 +236,12 @@
           "language": "en"
         }
       ]
+    },
+    "Cereno Scientific presenterar EPIMODE-studiens design och bidrar till expertdiskussioner om framtidens PAH-behandling vid Global CVCT Forum 2026": {
+      "title": "Cereno presenterade EPIMODE-studiens design vid CVCT",
+      "summary": "Det primära effektmåttet, förändring i lungkärlsmotstånd (PVR), utvärderas efter 36 veckor. Därefter följer 16 veckor efter ny randomisering.",
+      "details": "Två doser av CS1 jämförs med placebo som tillägg till stabil standardbehandling, som kan inkludera sotatercept. Postern presenterades vid CVCT i Washington den 7–9 december och beskrev studiedesignen. Cereno upprepade målen om slutförd rekrytering under 2027 och topline under Q4 2028.",
+      "source_url": "https://mfn.se/a/cereno-scientific/cereno-scientific-presenterar-epimode-studiens-design-och-bidrar-till-expertdiskussioner-om-framtidens-pah-behandling-vid-global-cvct-forum-2026"
     }
   }
 }
