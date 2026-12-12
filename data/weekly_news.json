@@ -3,7 +3,7 @@
   "company": "Cereno Scientific",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-11T16:21:58+01:00",
+  "updated_at": "2026-12-12T10:16:01+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -11,37 +11,35 @@
       "week": 50,
       "year": 2026,
       "start": "2026-12-07",
-      "end": "2026-12-11",
-      "generated_at": "2026-12-11T16:21:58+01:00",
+      "end": "2026-12-12",
+      "generated_at": "2026-12-12T10:16:00+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Cereno får regulatoriskt klartecken för EPIMODE i åtta europeiska länder. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
           "date": "2026-12-11",
-          "title": "Cereno presenterade EPIMODE-studiens design vid CVCT",
-          "category": "Klinisk utveckling",
-          "summary": "Det primära effektmåttet, förändring i lungkärlsmotstånd (PVR), utvärderas efter 36 veckor. Därefter följer 16 veckor efter ny randomisering.",
-          "source": "Cereno Scientific",
+          "title": "Cereno Scientific presenterar EPIMODE-studiens design och bidrar ti... - MFN",
+          "category": "Studie och resultat",
+          "summary": "",
+          "source": "MFN · bolagets pressmeddelande",
           "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-presenterar-epimode-studiens-design-och-bidrar-till-expertdiskussioner-om-framtidens-pah-behandling-vid-global-cvct-forum-2026",
-          "verified": true,
-          "origin": "källgranskad",
-          "source_note": "Manuellt källgranskad post",
-          "match_titles": [
-            "cereno presenterade epimode studiens design vid cvct",
-            "cereno scientific presenterar epimode studiens design och bidrar till expertdiskussioner om framtidens pah behandling vid global cvct forum 2026",
-            "cereno scientific presents epimode trial design and contributes to expert discussions on the future of pah treatment at global cvct forum 2026"
-          ],
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
           "sources": [
             {
               "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-presenterar-epimode-studiens-design-och-bidrar-till-expertdiskussioner-om-framtidens-pah-behandling-vid-global-cvct-forum-2026",
-              "title": "Cereno presenterade EPIMODE-studiens design vid CVCT",
-              "source": "Cereno Scientific",
-              "language": ""
+              "title": "Cereno Scientific presenterar EPIMODE-studiens design och bidrar till expertdiskussioner om framtidens PAH-behandling vid Global CVCT Forum 2026",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
             }
           ],
-          "details": "Två doser av CS1 jämförs med placebo som tillägg till stabil standardbehandling, som kan inkludera sotatercept. Postern presenterades vid CVCT i Washington den 7–9 december och beskrev studiedesignen. Cereno upprepade målen om slutförd rekrytering under 2027 och topline under Q4 2028.",
-          "importance": "",
-          "key_facts": [],
-          "editorial_verified": true
+          "editorial_verified": false,
+          "match_titles": [
+            "cereno presenterade epimode studiens design vid cvct",
+            "cereno scientific presenterar epimode studiens design och bidrar ti",
+            "cereno scientific presenterar epimode studiens design och bidrar till expertdiskussioner om framtidens pah behandling vid global cvct forum 2026",
+            "cereno scientific presents epimode trial design and contributes to expert discussions on the future of pah treatment at global cvct forum 2026"
+          ]
         },
         {
           "date": "2026-12-07",
@@ -403,9 +401,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.348,
         "latest_date": "2026-12-11",
-        "latest": 0.24,
-        "change_sek": -0.108,
-        "change_percent": -31.03,
+        "latest": 0.2356,
+        "change_sek": -0.1124,
+        "change_percent": -32.3,
         "source_url": "https://finance.yahoo.com/quote/CRNO-B.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
